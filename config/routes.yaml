@@ -33,3 +33,11 @@ llms_txt:
     format: 'txt'
     defaults:
         template: 'static/llms.txt.twig'
+
+# Les demandes de contact passent par le site de 4h04.
+contact:
+    path: "/contact"
+    controller: Symfony\Bundle\FrameworkBundle\Controller\RedirectController
+    defaults:
+        path: "https://4h04.com/contact/"
+        permanent: true

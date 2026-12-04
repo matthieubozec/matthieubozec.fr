@@ -17,10 +17,10 @@
           {% for node in navigation %}
             <twig:Menu:MenuItem icon="{{ node.icon|default(null) }}" link="{{ node.url }}">{{ node.title }}</twig:Menu:MenuItem>
           {% endfor %}
-          <twig:Menu:MenuItem icon="lucide:mail" link="{{  path('contact') }}" class="md:hidden">Contact</twig:Menu:MenuItem>
+          <twig:Menu:MenuItem icon="lucide:mail" link="{{ contact_url }}" class="md:hidden">Contacter 4h04</twig:Menu:MenuItem>
         </twig:Menu>
 
-        <twig:Button as="a" size="default" class="hidden md:inline-flex max-md:w-full max-md:mt-8" variant="outline" href="{{ path('contact') }}">Contact</twig:Button>
+        <twig:Button as="a" size="default" class="hidden md:inline-flex max-md:w-full max-md:mt-8" variant="outline" href="{{ contact_url }}">Contacter 4h04</twig:Button>
       </div>
     </div>
   </div>

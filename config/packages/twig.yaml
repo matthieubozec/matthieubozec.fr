@@ -1,5 +1,7 @@
 twig:
     file_name_pattern: '*.twig'
+    globals:
+        contact_url: 'https://4h04.com/contact/'
     form_themes:
         - form/theme.html.twig
 

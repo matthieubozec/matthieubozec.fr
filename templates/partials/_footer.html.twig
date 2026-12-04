@@ -7,8 +7,8 @@
         Développeur full stack spécialisé en Symfony, WordPress et React.<br>
         Basé près de Poitiers, co-gérant de <a href="https://4h04.com" class="underline hover:text-white">4h04</a>.
       </p>
-      <twig:Button as="a" variant="light" href="{{ path('contact') }}">
-        Me contacter
+      <twig:Button as="a" variant="light" href="{{ contact_url }}">
+        Contacter 4h04
       </twig:Button>
     </div>
 
@@ -19,7 +19,7 @@
           {% for node in flatten_navigation %}
             <li><a href="{{ node.url }}" class="hover:text-white transition">{{ node.title }}</a></li>
           {% endfor %}
-          <li><a href="{{ path('contact') }}" class="hover:text-white transition">Contact</a></li>
+          <li><a href="{{ contact_url }}" class="hover:text-white transition">Contacter 4h04</a></li>
         </ul>
       </nav>
     </div>

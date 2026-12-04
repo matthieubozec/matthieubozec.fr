@@ -11,10 +11,13 @@
         {% block content '' %}
       </div>
       {% if withCta %}
-        <twig:Button as="a" size="lg" variant="highlight" href="{{ path('contact') }}">
-          Discutons de votre projet
+        <twig:Button as="a" size="lg" variant="highlight" href="{{ contact_url }}">
+          Écrire à 4h04
           <twig:ux:icon name="lucide:chevron-right" class="size-6" />
         </twig:Button>
+        <p class="text-sm text-balance max-w-prose">
+          Mes prestations passent par 4h04, l’agence web que j’ai co-fondée : le formulaire de contact est sur son site.
+        </p>
       {% endif %}
     </div>
     {% if imagePath %}
